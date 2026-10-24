@@ -1,4 +1,5 @@
 ## im will
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=hey+im+will+im+stupid+<3)](https://git.io/typing-svg)
 hi! im will. i like making dumb things and just weird stuff. im working on dscs, the decentralized simple chatroom system
 im learning java and python and know html css js and pug
 email me at will@searchbirds.com
