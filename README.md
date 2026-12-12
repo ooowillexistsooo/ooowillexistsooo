@@ -5,7 +5,7 @@ email me at will@searchbirds.com
  - hack club member
  - he/they
 
-[![will's GitHub stats](https://github-readme-stats.vercel.app/api?username=will)](https://github.com/anuraghazra/github-readme-stats)
+[![will's GitHub stats](https://github-readme-stats.vercel.app/api?username=ooowillexistsooo)](https://github.com/anuraghazra/github-readme-stats)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=ooowillexistsooo&theme=calm-pink&hide_border=true&timezone=PST)](https://git.io/streak-stats)
 
