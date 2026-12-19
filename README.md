@@ -1,5 +1,4 @@
 ## im will
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=hey+im+will](https://git.io/typing-svg)
 <br>
 hi! im will. i like making dumb things and just weird stuff. im working on rss app ++ pro max check it out
 email me at will@searchbirds.com
